@@ -127,7 +127,8 @@ main > .wide { margin-top: clamp(1rem, 3vw, 2rem); }
 
 .studies img { aspect-ratio: 3 / 2; object-fit: contain; background: var(--space); }
 
-.combat-video { margin-bottom: 2rem; border: 1px solid var(--hull); }
+h3.sub { margin-top: 1.25rem; font-size: 1.4rem; letter-spacing: 0.02em; }
+.combat-video { display: block; width: 100%; height: auto; margin-bottom: 2rem; border: 1px solid var(--hull); }
 
 footer {
   margin-top: clamp(3rem, 7vw, 5rem);
